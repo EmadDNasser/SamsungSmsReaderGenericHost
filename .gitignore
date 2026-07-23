@@ -1,0 +1,41 @@
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.su
+*.o
+*.a
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.iml
+*.user
+*.suo
+*.sln
+
+# Rider
+.idea/
+*.sln.iml
+.localhistory/
+
+# Log files
+*.log
+sms_reader_log.txt
+payment_test_log.txt
+api_test_log.txt
+mobile_test_log.txt
+
+# Output files
+latest_sms.txt
+window_dump.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+.env
+local.settings.json
