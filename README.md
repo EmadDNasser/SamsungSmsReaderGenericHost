@@ -1,13 +1,12 @@
 # Samsung SMS Reader - Professional Automation Service
 
+Automated SMS reading and OTP extraction from Samsung devices via ADB** — Production-ready service for QA automation, payment testing, and integration testing.
+Perfect for automating workflows that require SMS-based verification (OTP, 2FA, email verification codes).
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![.NET](https://img.shields.io/badge/.NET-8.0+-blue.svg)](https://dotnet.microsoft.com/)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-green.svg)](#)
 [![Build](https://img.shields.io/badge/Build-Passing-success.svg)](#)
-
-**Automated SMS reading and OTP extraction from Samsung devices via ADB** — Production-ready service for QA automation, payment testing, and integration testing.
-
-Perfect for automating workflows that require SMS-based verification (OTP, 2FA, email verification codes).
 
 ## 🎯 Why This Matters
 
